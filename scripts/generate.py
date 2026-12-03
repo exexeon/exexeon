@@ -109,7 +109,6 @@ def header_svg(t):
 <g stroke="{t["line"]}">{"".join(f'<line x1="{x}" y1="0" x2="{x}" y2="{H}"/>' for x in range(60, W, 60))}</g>
 <rect x="24" y="24" width="10" height="10" fill="{t["fg"]}"/>
 <text x="44" y="33" fill="{t["mute"]}" font-size="11" letter-spacing="3">AHMEDASKER.DEV</text>
-<text x="{W-24}" y="33" fill="{t["mute"]}" font-size="11" letter-spacing="3" text-anchor="end">● ONLINE</text>
 <g class="t"><text x="24" y="122" fill="{t["fg"]}" font-size="62" font-weight="800" letter-spacing="-1">AHMED ASKER</text></g>
 <g class="t" style="animation-delay:.25s"><text x="28" y="160" fill="{t["mute"]}" font-size="15" letter-spacing="2">PRE-SALES ENGINEER &amp; TECHNICAL LEAD <tspan class="cur" fill="{t["fg"]}">█</tspan></text></g>
 <line x1="24" y1="190" x2="{W-24}" y2="190" stroke="{t["line"]}"/>

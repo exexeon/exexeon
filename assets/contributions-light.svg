@@ -6,7 +6,7 @@
 <text x="835" y="34" class="l" text-anchor="end">LAST 12 MONTHS / @EXEXEON</text>
 <line x1="24" y1="48" x2="835" y2="48" stroke="#E6E6E6"/>
 <text x="24.0" y="74" class="k">TOTAL</text>
-<text x="24.0" y="102" class="v">472</text>
+<text x="24.0" y="102" class="v">475</text>
 <line x1="186.2" y1="60" x2="186.2" y2="104" stroke="#E6E6E6"/>
 <text x="198.2" y="74" class="k">CURRENT STREAK</text>
 <text x="198.2" y="102" class="v">2d</text>
@@ -402,7 +402,7 @@
 <rect class="c" style="animation-delay:728ms" x="820" y="143" width="12" height="12" fill="#000000"><title>2026-11-30: 9</title></rect>
 <rect class="c" style="animation-delay:728ms" x="820" y="158" width="12" height="12" fill="#F0F0F0"><title>2026-12-01: 0</title></rect>
 <rect class="c" style="animation-delay:728ms" x="820" y="173" width="12" height="12" fill="#C8C8C8"><title>2026-12-02: 1</title></rect>
-<rect class="c" style="animation-delay:728ms" x="820" y="188" width="12" height="12" fill="#000000"><title>2026-12-03: 16</title></rect>
+<rect class="c" style="animation-delay:728ms" x="820" y="188" width="12" height="12" fill="#000000"><title>2026-12-03: 19</title></rect>
 <text x="690" y="265" class="l">LESS</text>
 <rect x="730" y="255" width="12" height="12" fill="#F0F0F0"/>
 <rect x="745" y="255" width="12" height="12" fill="#C8C8C8"/>
