@@ -4,7 +4,7 @@ import datetime as dt, json, os, urllib.request
 from xml.sax.saxutils import escape
 
 USER = os.environ.get("GH_USER", "exexeon")
-TOKEN = os.environ["GITHUB_TOKEN"]
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
 FONT = "ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace"
 
@@ -116,9 +116,7 @@ def header_svg(t):
 </svg>'''
 
 if __name__ == "__main__":
-    total, weeks = fetch()
     os.makedirs(OUT, exist_ok=True)
     for name, t in THEMES.items():
-        open(os.path.join(OUT, f"contributions-{name}.svg"), "w", encoding="utf-8").write(grid_svg(total, weeks, t))
         open(os.path.join(OUT, f"header-{name}.svg"), "w", encoding="utf-8").write(header_svg(t))
     print("total", total)
