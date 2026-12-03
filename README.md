@@ -44,8 +44,6 @@
 
 &nbsp;
 
-&nbsp;
-
 <div align="center">
 <sub><b>Ahmed Asker</b> · Pre-sales Engineer &amp; Technical Lead · <a href="https://ahmedasker.dev">ahmedasker.dev</a> · <a href="https://github.com/exexeon">github.com/exexeon</a></sub>
 </div>

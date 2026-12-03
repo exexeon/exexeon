@@ -119,4 +119,4 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for name, t in THEMES.items():
         open(os.path.join(OUT, f"header-{name}.svg"), "w", encoding="utf-8").write(header_svg(t))
-    print("total", total)
+    print("ok")
