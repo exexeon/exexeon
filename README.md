@@ -1,3 +1,4 @@
+<!-- Ahmed Asker | Pre-sales Engineer & Technical Lead | https://ahmedasker.dev -->
 <!-- Monochrome profile. Graphics in /assets are regenerated daily by .github/workflows/update.yml -->
 <div align="center">
 
@@ -6,8 +7,13 @@
   <img src="assets/header-light.svg" alt="Ahmed Asker" width="100%">
 </picture>
 
+<h3>Ahmed Asker</h3>
+<b>Pre-sales Engineer &amp; Technical Lead</b> · IoT · ERP · Integrations<br/>
+<sub>Bridging hardware and enterprise software: IoT systems, complex integrations, and technical teams that deliver at scale.</sub>
+
 <br/><br/>
 
+<a href="https://ahmedasker.dev"><img src="https://img.shields.io/badge/AHMEDASKER.DEV-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="ahmedasker.dev"/></a>
 <a href="https://github.com/exexeon?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://github.com/exexeon/ColorAssist/releases/latest"><img src="https://img.shields.io/badge/LATEST_RELEASE-COLORASSIST-FFFFFF?style=for-the-badge&labelColor=000000&color=FFFFFF"/></a>
 
@@ -15,31 +21,11 @@
 
 &nbsp;
 
-### `> whoami`
-
-```txt
-name      Ahmed Asker
-focus     tools · systems · automation · iot
-os        linux / windows
-status    shipping things
-```
-
-&nbsp;
-
-### `> stack`
+### `> certified`
 
 <p>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=dotnet&logoColor=white" alt="C%23"/>
-<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/ERPNext-000000?style=for-the-badge&logo=frappe&logoColor=white" alt="ERPNext"/>
-<img src="https://img.shields.io/badge/Frappe-000000?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe"/>
-<br/>
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/NGINX-000000?style=for-the-badge&logo=nginx&logoColor=white" alt="NGINX"/>
-<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-<img src="https://img.shields.io/badge/MQTT-000000?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
+<img src="https://img.shields.io/badge/PMP-PROJECT_MANAGEMENT_PROFESSIONAL-FFFFFF?style=for-the-badge&labelColor=000000&color=FFFFFF" alt="PMP"/>
+<img src="https://img.shields.io/badge/AWS-CLOUD_PRACTITIONER-FFFFFF?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=000000&color=FFFFFF" alt="AWS Certified Cloud Practitioner"/>
 </p>
 
 &nbsp;
@@ -76,3 +62,9 @@ status    shipping things
 </picture>
 
 <div align="center"><sub>■ ■ ■ — refreshed daily by GitHub Actions — ■ ■ ■</sub></div>
+
+&nbsp;
+
+<div align="center">
+<sub><b>Ahmed Asker</b> · Pre-sales Engineer &amp; Technical Lead · <a href="https://ahmedasker.dev">ahmedasker.dev</a> · <a href="https://github.com/exexeon">github.com/exexeon</a></sub>
+</div>
