@@ -41,7 +41,6 @@
 | project | about |
 |:--|:--|
 | [`simple-six-motor-controller-web-page`](https://github.com/exexeon/simple-six-motor-controller-web-page) | web control panel for a six-motor controller |
-| [`victory-100-save`](https://github.com/exexeon/victory-100-save) | 100% save for Victory, converted from the PS5 version |
 
 &nbsp;
 
