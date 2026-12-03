@@ -21,15 +21,6 @@
 
 &nbsp;
 
-### `> certified`
-
-<p>
-<img src="https://img.shields.io/badge/PMP-PROJECT_MANAGEMENT_PROFESSIONAL-FFFFFF?style=for-the-badge&labelColor=000000&color=FFFFFF" alt="PMP"/>
-<img src="https://img.shields.io/badge/AWS-CLOUD_PRACTITIONER-FFFFFF?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=000000&color=FFFFFF" alt="AWS Certified Cloud Practitioner"/>
-</p>
-
-&nbsp;
-
 ### `> featured`
 
 <table>
